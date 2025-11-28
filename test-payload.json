@@ -1,0 +1,4 @@
+{
+  "httpMethod": "POST",
+  "body": "{\"fileName\": \"test.csv\", \"fileContent\": \"productId,date,quantity,revenue\\nPROD001,2024-01-01,10,150.00\"}"
+}

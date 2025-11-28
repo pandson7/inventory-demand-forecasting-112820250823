@@ -1,0 +1,41 @@
+{
+  "TableName": "SalesHistory112820250823",
+  "AttributeDefinitions": [
+    {
+      "AttributeName": "recordId",
+      "AttributeType": "S"
+    },
+    {
+      "AttributeName": "productId",
+      "AttributeType": "S"
+    }
+  ],
+  "KeySchema": [
+    {
+      "AttributeName": "recordId",
+      "KeyType": "HASH"
+    }
+  ],
+  "GlobalSecondaryIndexes": [
+    {
+      "IndexName": "ProductIdIndex",
+      "KeySchema": [
+        {
+          "AttributeName": "productId",
+          "KeyType": "HASH"
+        }
+      ],
+      "Projection": {
+        "ProjectionType": "ALL"
+      },
+      "ProvisionedThroughput": {
+        "ReadCapacityUnits": 5,
+        "WriteCapacityUnits": 5
+      }
+    }
+  ],
+  "ProvisionedThroughput": {
+    "ReadCapacityUnits": 5,
+    "WriteCapacityUnits": 5
+  }
+}
